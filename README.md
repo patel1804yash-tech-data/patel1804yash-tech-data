@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi, I'm Yash Patel 👋
 
-<!--
-**patel1804yash-tech-data/patel1804yash-tech-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python Developer | B.Sc. IT Graduate
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a B.Sc. Information Technology graduate passionate about Data Analytics, Python programming, SQL, and Business Intelligence. I enjoy working with data, discovering meaningful insights, and creating dashboards that support better business decisions.
+
+---
+
+## 🚀 About Me
+
+- 🎓 B.Sc. Information Technology Graduate
+- 📊 Interested in Data Analytics and Business Intelligence
+- 🐍 Learning and working with Python and SQL
+- 📈 Interested in Power BI, Tableau and Excel
+- 💡 Passionate about data visualization and problem-solving
+- 🌱 Continuously learning new technologies
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming:** Python, SQL
+
+**Data Analysis:** Pandas, NumPy, Excel
+
+**Data Visualization:** Power BI, Tableau, Matplotlib, Seaborn
+
+**Database:** MySQL
+
+**Tools:** Jupyter Notebook, VS Code, Git, GitHub
+
+---
+
+## 📂 Featured Projects
+
+### 1. Student Placement Analysis
+- Analyzed student placement data using Python.
+- Worked with Pandas and NumPy.
+- Explored data preprocessing and machine learning classification.
+
+### 2. SQL Business Analysis
+- Practiced SQL queries for customer and booking analysis.
+- Used Joins, CTEs, Group By and Stored Procedures.
+- Explored business insights using SQL.
+
+### 3. Sales Data Analysis
+- Explored sales and customer data.
+- Practiced data analysis and visualization.
+- Worked on Power BI dashboard concepts.
+
+---
+
+## 🏆 Certifications & Learning
+
+- TCS Data Analytics Course
+- Deloitte Australia Data Analytics Job Simulation – Forage
+- Advanced Excel Course
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/yash-patel-362463417/
+- 📧 Email: patel1804yash@gmail.com
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
+
+I'm always interested in learning, building projects, and improving my technical skills.
